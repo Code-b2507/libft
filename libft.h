@@ -3,21 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bmansour <bmansour@student.42.fr>          +#+  +:+       +#+        */
+/*   By: bmansour <bmansour@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 21:38:54 by bmansour          #+#    #+#             */
-/*   Updated: 2026/11/27 22:23:47 by bmansour         ###   ########.fr       */
+/*   Updated: 2026/12/06 19:45:53 by bmansour         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stdio.h>
 # include <stdlib.h>
 # include <unistd.h>
-# include <string.h>
-# include <stdint.h>
 
 typedef struct s_list
 {

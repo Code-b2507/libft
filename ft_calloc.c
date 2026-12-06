@@ -12,15 +12,15 @@
 
 #include "libft.h"
 
-void	*ft_calloc(size_t n, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*ptr;
 
-	if (n != 0 && size > SIZE_MAX / n)
+	if (nmemb != 0 && size > SIZE_MAX / nmemb)
 		return (NULL);
-	ptr = (void *)malloc(n * size);
+	ptr = (void *)malloc(nmemb * size);
 	if (!ptr)
 		return (NULL);
-	ft_bzero(ptr, (n * size));
+	ft_bzero(ptr, (nmemb * size));
 	return (ptr);
 }

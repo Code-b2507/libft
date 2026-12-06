@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bmansour <bmansour@student.42.fr>          +#+  +:+       +#+        */
+/*   By: bmansour <bmansour@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 01:06:45 by bmansour          #+#    #+#             */
-/*   Updated: 2026/11/27 22:42:31 by bmansour         ###   ########.fr       */
+/*   Updated: 2026/12/06 20:16:55 by bmansour         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int	iter;
-	int	number;
-	int	sign;
+	int		iter;
+	int		sign;
+	long	number;
 
 	sign = 1;
 	number = 0;
@@ -36,5 +36,5 @@ int	ft_atoi(const char *nptr)
 		number = (number * 10) + (nptr[iter] - '0');
 		iter++;
 	}
-	return (sign * number);
+	return ((int)(sign * number));
 }
